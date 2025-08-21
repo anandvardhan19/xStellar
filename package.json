@@ -1,0 +1,15 @@
+{
+  "name": "solar-system-visualization",
+  "version": "1.0.0",
+  "description": "Interactive 3D solar system visualization showing Earth and other planets orbiting the Sun with asteroids",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "start": "python3 -m http.server 8000",
+    "streamlit": "streamlit run streamlit_app.py",
+    "streamlit-dev": "streamlit run streamlit_app.py --server.runOnSave true"
+  },
+  "keywords": ["solar-system", "3d", "astronomy", "planets", "visualization", "streamlit", "asteroids"],
+  "author": "",
+  "license": "MIT"
+}

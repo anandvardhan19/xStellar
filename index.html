@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Visualization</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="info">
+        <h1>Solar System Explorer</h1>
+        <div id="controls">
+            <button id="playPause">⏸️ Pause</button>
+            <button id="speedUp">⏩ Speed Up</button>
+            <button id="slowDown">⏪ Slow Down</button>
+            <button id="resetView">🏠 Reset View</button>
+        </div>
+        <div id="planet-info">
+            <h3>Solar System Objects</h3>
+            <div id="selected-planet">Click on planets or asteroids to learn more!<br><small>🌟 Notice the bright Sun and 🪨 asteroid belt between Mars & Jupiter!</small></div>
+        </div>
+    </div>
+    
+    <div id="loading">Loading Solar System...</div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
